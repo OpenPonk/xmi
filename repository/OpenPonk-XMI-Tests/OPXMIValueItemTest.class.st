@@ -67,5 +67,6 @@ OPXMIValueItemTest >> testValueAttributeEqualityAndHash [
 	self assert: first hash equals: same hash.
 	self deny: first equals: differentName.
 	self deny: first equals: differentValue.
-	self deny: first equals: valueElement
+	self deny: first equals: valueElement.
+	self deny: valueElement equals: first
 ]
